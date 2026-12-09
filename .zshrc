@@ -263,3 +263,6 @@ export SDKMAN_DIR="$HOME/.sdkman"
 
 # Untracked secrets (API tokens, e.g. JIRA_*). Never commit this file.
 [[ -f ~/.secrets.zsh ]] && source ~/.secrets.zsh
+
+
+export OPENROUTER_API_KEY=xxxx
