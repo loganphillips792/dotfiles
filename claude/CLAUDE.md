@@ -1,6 +1,6 @@
 ## Knowledge Base
 - Root: `/Volumes/NO_NAME/knowledge_base/`
-- Update the relevant knowledge base file when adding new commands or keybinds
+- If something seems relevant to add to the knowledge base (e.g. new commands or keybinds), ask me first. Never edit it without my explicit yes.
 
 ## Context Efficiency
 ### Subagent Discipline
