@@ -17,6 +17,8 @@ Name, Authors, Edition, File Type, Finished, ISBN-13, Tags
 
 Every row has all 7 columns (6 tabs). Below the block, briefly note only what the user should know, such as a missing ISBN, several ISBNs, or an uncertain value.
 
+End every answer with a one-line reminder: if the row lands in a single cell or looks wrong when pasted into Google Sheets, paste with Cmd+Shift+V (Ctrl+Shift+V on Windows/Linux), which pastes without formatting.
+
 ## Column rules
 
 - **Name:** full title with subtitle. Convert every colon to a hyphen, so `Title: Subtitle` becomes `Title - Subtitle`. Use the title in the book, not the file name.
